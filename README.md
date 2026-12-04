@@ -62,8 +62,6 @@ written to `data/cleaned/`.
 | `geolocation` | one row per zip prefix coordinate | latitude, longitude, city, state |
 | `category_translation` | one row per category | Portuguese → English category name |
 
-Dataset source: <https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce>
-
 ## Tech Stack
 
 - **Language:** Python 3.10
